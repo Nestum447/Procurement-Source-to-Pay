@@ -1,0 +1,5 @@
+Doc_SAP,Modulo,Proveedor,Categoria,Detalle,Monto_Spend,Ahorro_Potencial,Cumple_Politica,Estado_S2P,Responsable_Area,Fecha
+OC-45008940,Source-to-Pay,Cartonera Centroamericana,Empaque Corrugado,OC liberada tras validación de precios en contrato marco SAP,21500.00,1290.00,1,Liberada a Pago,Finanzas & AP,2026-12-31
+ALT-90029,Altas & Homologación,Logística Aduanera del Sur,Servicios Aduanales,Solicitud de alta de proveedor en validación de documentos legales,8900.00,650.00,1,Alta en Revisión,Procurement Local,2026-12-31
+MAQ-3052,Maquila & Terceros,Maquilas y Empaques S.A.,Maquila Almacén,Reetiquetado y termoencogido de 6,000 unidades en bodega principal,14200.00,850.00,1,En Ejecución SLA,Operaciones Almacén,2026-12-31
+INI-7018,Spend & Supply Chain,Resinas Industriales,Materia Prima,Negociación regional de volumen anual para homologación de precios en cluster,62000.00,4340.00,1,Iniciativa Activa,Cluster Regional,2026-12-31
